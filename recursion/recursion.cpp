@@ -1,10 +1,18 @@
 #include<iostream>
 using namespace std;
-int main(){
-    int n=5;
-    for(int i=n;i>0;i--){
-        cout<<i<<"days left for birthday"<<endl;
+void fun(int n)
+{
+
+    if(n==0){
+        cout<<"happy birthday";
+        return;
     }
-    cout<<"happy birthday";
+    cout<<n<<"days left for birthday"<<endl;
+    fun(n-1);   
 
 }
+int main(){
+
+fun(8);
+}
+
