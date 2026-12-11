@@ -11,7 +11,15 @@ int fun(int n){
 }
 
 int main(){
+
+    int n;
+    n=-1;
+
+    if(n<0){
+        cout<<"factorial of this number is not possible";
+        return 0;
+    }
     
-    cout<<fun(0);
+    cout<<fun(n);
     
 }
