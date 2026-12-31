@@ -25,6 +25,16 @@ class ar{
             cout<<"pushed"<<value<<"into the stack";
         }
     }
+
+    void pop(){
+        if(top==-1){
+            cout<<"stack underflow";
+        }
+        else{
+        cout<<"popped"<<arr[top]<<"from the stack";
+        top--;
+        }
+    }
     
 };
 
@@ -35,6 +45,7 @@ int main(){
     
     s.push(6);
     s.push(7);
+    s.pop();
 
 
 }
